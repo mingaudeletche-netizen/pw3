@@ -1,7 +1,7 @@
 /* Estilo geral da página */
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #f4f4f4;
+    background-color: #fffd8e;
     color: #333;
     text-align: center;
     margin-top: 80px;
@@ -9,7 +9,7 @@ body {
 
 /* Título */
 h1 {
-    color: #0056b3;
+    color: #00437a;
 }
 
 /* Parágrafo */
